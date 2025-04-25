@@ -54,3 +54,46 @@ For each test case, compute the smallest non-negative integer \( $t$ \) (in seco
     - Position of B: \( $5 + 2 \cdot 0 = 5$ \) meters.
   - Since \( $x_a = x_b$ \), Car A is already at the same position as Car B at \( $t = 0$ \), and \( $v_a > v_b$ \), so overtaking occurs at \( $t = 0$ \).
   - Output: \( 0 \).
+
+---
+
+**Validation Code:**
+```
+#include <bits/stdc++.h>
+using namespace std;
+
+int32_t main() {
+    ios::sync_with_stdio(false);
+    cin.tie(0);
+    int t=1;
+    cin >> t;
+    for(int it=1; it<=t; it++) {
+        int xa,xb,va,vb;
+        cin>>xa>>xb>>va>>vb;
+        long long ans=LLONG_MAX;
+        long long l=0,r=INT_MAX;
+        while(l<=r) {
+            long long m=(l+r)/2;
+            long long sa=xa+m*va;
+            long long sb=xb+m*vb;
+            if(sa>=sb) {
+                ans=min(ans,m);
+                r=m-1;
+            } else {
+                l=m+1;
+            }
+        }
+
+        if(ans==LLONG_MAX) {
+            cout<<"-1\n";
+        } else {
+            cout<<ans<<"\n";
+        }
+    }
+    return 0;
+}
+```
+
+***NB: There exit Mathematical Solution also***
+
+$$ t = \frac{(x_b - x_a) + (v_a - v_b - 1)}{v_a - v_b} $$
