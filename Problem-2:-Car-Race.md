@@ -97,3 +97,31 @@ int32_t main() {
 ***NB: There exit Mathematical Solution also***
 
 $$ t = \frac{(x_b - x_a) + (v_a - v_b - 1)}{v_a - v_b} $$
+
+
+```
+#include <bits/stdc++.h>
+using namespace std;
+
+int32_t main() {
+    ios::sync_with_stdio(false);
+    cin.tie(0);
+    int t;
+    cin >> t;
+    while (t--) {
+        int xa, xb, va, vb;
+        cin >> xa >> xb >> va >> vb;
+        if (va > vb) {
+            long long num = xb - xa;
+            long long den = va - vb;
+            long long ans = (num + den - 1) / den;
+            cout << ans << "\n";
+        } else if (xa == xb) {
+            cout << "0\n";
+        } else {
+            cout << "-1\n";
+        }
+    }
+    return 0;
+}
+```
