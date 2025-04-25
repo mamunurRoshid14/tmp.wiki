@@ -59,3 +59,28 @@ For each query \( (L, R) \) in each test case, output the bitwise XOR of the ele
 - **Test Case 2:**
   - Query \( $(1, 2) \): \( 1 \oplus 2 = 3$ \)
   - Query \( $(2, 3) \): \( 2 \oplus 3 = 1$ \)
+
+---
+
+**Validation Code:**
+```
+#include <bits/stdc++.h>
+using namespace std;
+
+int32_t main() {
+    ios::sync_with_stdio(false);
+    cin.tie(0);
+    int t=1;
+    cin >> t;
+    for(int it=1; it<=t; it++) {
+        int n,q; cin>>n>>q;
+        long long arr[n+2]; for(int i=1;i<=n;i++)cin>>arr[i];
+        arr[0]=0; for(int i=1;i<=n;i++)arr[i]^=arr[i-1];
+        while(q--){
+            int l,r; cin>>l>>r;
+            cout<<(arr[r]^arr[l-1])<<"\n";
+        }
+    }
+    return 0;
+}
+```
