@@ -2,7 +2,7 @@
 
 **Problem Statement:**
 
-You are given an array \( A \) of \( N \) integers. You need to process \( Q \) queries, where each query provides two integers \( L \) and \( R \) (1-based indexing) such that \( $1 \leq L \leq R \leq N $\). For each query, compute the bitwise XOR of all elements in the subarray \( A[L \dots R] \). The problem consists of multiple test cases.
+You are given an array \( A \) of \( N \) integers. You need to process \( Q \) queries, where each query provides two integers \( L \) and \( R \) (1-based indexing) such that \( $1 \leq L \leq R \leq N $\). For each query, compute the bitwise XOR of all elements in the subarray \( $A[L \dots R]$ \). The problem consists of multiple test cases.
 
 **Input Constraints:**
 - \( $1 \leq T \leq 10^4$ \), the number of test cases.
