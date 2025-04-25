@@ -1,6 +1,6 @@
 ### Problem 2: Car Race
 
-**Problem Statement: Overtaking Time**
+**Problem Statement: Car Race**
 
 Two cars, A and B, are driving in the same direction along a straight road. At a certain time, Car A is at position \( $x_a$ \) meters with a constant speed of \( $v_a$ \) meters per second (m/s), and Car B is at position \( $x_b4$ \) meters with a constant speed of \( $v_b$ \) m/s, where \( $x_a \leq x_b$ \). You need to determine the smallest non-negative integer time \( $t$ \) (in seconds) after which Car A overtakes Car B.
 
